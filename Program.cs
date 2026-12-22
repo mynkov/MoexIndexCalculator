@@ -341,10 +341,10 @@ static MyTinkoffStock GetMyTinkoffStock(string ticker, TinkoffPortfolios.Tinkoff
             //myStockCap = 925000;
             break;
         case "GAZP":
-            AddStocks(30820);
+            AddStocks(31320);
             break;
         case "GMKN":
-            AddStocks(16190);
+            AddStocks(18540);
             break;
         case "PLZL":
             AddStocks(1727);
@@ -353,10 +353,13 @@ static MyTinkoffStock GetMyTinkoffStock(string ticker, TinkoffPortfolios.Tinkoff
             AddStocks(678);
             break;
         case "ROSN":
-            AddStocks(5648);
+            AddStocks(12408);
             break;
         case "SBERP":
             AddStocks(19377);
+            break;
+        case "VTBR":
+            AddStocks(15434);
             break;
     }
     ;
